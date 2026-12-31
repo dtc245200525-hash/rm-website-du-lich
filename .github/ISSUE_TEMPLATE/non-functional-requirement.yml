@@ -1,0 +1,32 @@
+name: Yêu cầu phi chức năng (NFR)
+description: Tạo Issue cho yêu cầu hiệu năng, bảo mật, UI/UX, khả năng sẵn sàng...
+title: "[NFR-XX] Tên yêu cầu phi chức năng"
+labels: ["type:NFR", "status:todo"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Nhóm NFR
+      options:
+        - "Hiệu năng (Performance)"
+        - "Bảo mật (Security)"
+        - "Khả năng sử dụng / Responsive (Usability)"
+        - "Độ tin cậy / Sao lưu (Reliability)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả chỉ tiêu định lượng
+      placeholder: "Ví dụ: Thời gian phản hồi < 3 giây với 500 người dùng đồng thời..."
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Phương pháp kiểm chứng
+      value: |
+        - [ ] Kiểm thử tự động / đo lường
+        - [ ] Rà soát bảo mật / giao diện
+    validations:
+      required: true

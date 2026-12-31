@@ -1,0 +1,23 @@
+ReqID,IssueType,EpicID,EpicName,Summary,BusinessGoal,Priority,StoryPoints,Sprint,Status,Labels,TestCaseID
+FR-01,Story,EPIC-01,Quản lý tài khoản & Phân quyền người dùng,[FR-01] Đăng ký tài khoản khách hàng,Thu hút và định danh người dùng,High,3,Sprint 1,Done,FR;Auth;MVP,TC-01
+FR-02,Story,EPIC-01,Quản lý tài khoản & Phân quyền người dùng,[FR-02] Đăng nhập đăng xuất và khôi phục mật khẩu,Kiểm soát truy cập an toàn,Highest,3,Sprint 1,Done,FR;Auth;Security;MVP,TC-02
+FR-03,Story,EPIC-01,Quản lý tài khoản & Phân quyền người dùng,[FR-03] Quản lý hồ sơ cá nhân và đổi mật khẩu,Cá nhân hóa thông tin liên hệ,Medium,2,Sprint 1,Done,FR;Profile,TC-03
+FR-04,Story,EPIC-02,Khám phá Tìm kiếm & Xem thông tin Tour du lịch,[FR-04] Hiển thị trang chủ và điểm đến nổi bật,Tăng tỷ lệ khám phá tour,High,3,Sprint 1,Done,FR;Catalog;UI-UX;MVP,TC-04
+NFR-01,Task,EPIC-06,Yêu cầu phi chức năng & Quản lý thay đổi,[NFR-01] Giao diện Responsive đa thiết bị,Đảm bảo trải nghiệm Desktop và Mobile,High,3,Sprint 1,Done,NFR;UI-UX;Responsive,TC-18
+FR-05,Story,EPIC-02,Khám phá Tìm kiếm & Xem thông tin Tour du lịch,[FR-05] Tìm kiếm và lọc Tour đa tiêu chí,Tìm đúng tour nhanh chóng,Highest,5,Sprint 2,Done,FR;Search;MVP,TC-05
+FR-06,Story,EPIC-02,Khám phá Tìm kiếm & Xem thông tin Tour du lịch,[FR-06] Xem chi tiết Tour lịch trình và chính sách,Cung cấp đầy đủ thông tin trước khi đặt,Highest,5,Sprint 2,Done,FR;Catalog;MVP,TC-06
+FR-07,Story,EPIC-03,Đặt Tour Khuyến mãi & Thanh toán trực tuyến,[FR-07] Đặt Tour và nhập thông tin hành khách,Ghi nhận đơn đặt chỗ chính xác,Highest,5,Sprint 2,Done,FR;Booking;MVP,TC-07
+FR-08,Story,EPIC-03,Đặt Tour Khuyến mãi & Thanh toán trực tuyến,[FR-08] Áp dụng mã giảm giá Voucher khi thanh toán,Thúc đẩy chuyển đổi qua ưu đãi,Medium,3,Sprint 2,In Progress,FR;Promotion;Booking,TC-08
+FR-09,Story,EPIC-03,Đặt Tour Khuyến mãi & Thanh toán trực tuyến,[FR-09] Thanh toán trực tuyến và xuất vé điện tử,Hoàn tất giao dịch tự động,Highest,8,Sprint 2,In Progress,FR;Payment;MVP,TC-09
+FR-10,Story,EPIC-03,Đặt Tour Khuyến mãi & Thanh toán trực tuyến,[FR-10] Xem lịch sử đặt Tour và yêu cầu hủy Tour,Minh bạch trạng thái và hoàn hủy,High,5,Sprint 2,To Do,FR;Booking,TC-10
+NFR-02,Task,EPIC-06,Yêu cầu phi chức năng & Quản lý thay đổi,[NFR-02] Bảo mật dữ liệu và giao dịch thanh toán,Tuân thủ an toàn thông tin,Highest,5,Sprint 2,To Do,NFR;Security;Payment,TC-19
+FR-11,Story,EPIC-04,Chăm sóc khách hàng & Tương tác,[FR-11] Lưu Tour yêu thích và So sánh Tour,Hỗ trợ khách hàng ra quyết định,Low,3,Sprint 3,To Do,FR;Engagement,TC-11
+FR-12,Story,EPIC-04,Chăm sóc khách hàng & Tương tác,[FR-12] Đánh giá và xếp hạng sao sau khi đi Tour,Xây dựng độ tin cậy dịch vụ,Medium,3,Sprint 3,To Do,FR;Review,TC-12
+FR-13,Story,EPIC-04,Chăm sóc khách hàng & Tương tác,[FR-13] Gửi yêu cầu tư vấn hỗ trợ trực tuyến,Nâng cao chất lượng CSKH,Medium,3,Sprint 3,To Do,FR;Support,TC-13
+FR-14,Story,EPIC-05,Quản trị hệ thống & Báo cáo thống kê,[FR-14] Quản trị Quản lý danh mục Tour và lịch khởi hành,Vận hành danh mục sản phẩm,Highest,5,Sprint 3,To Do,FR;Admin;MVP,TC-14
+FR-15,Story,EPIC-05,Quản trị hệ thống & Báo cáo thống kê,[FR-15] Quản trị Quản lý và xử lý đơn đặt Tour,Kiểm soát vận hành và hoàn tiền,Highest,5,Sprint 3,To Do,FR;Admin;Booking,TC-15
+NFR-03,Task,EPIC-06,Yêu cầu phi chức năng & Quản lý thay đổi,[NFR-03] Hiệu năng tải trang và chịu tải đồng thời,Đáp ứng lưu lượng truy cập cao điểm,High,3,Sprint 3,To Do,NFR;Performance,TC-20
+FR-16,Story,EPIC-05,Quản trị hệ thống & Báo cáo thống kê,[FR-16] Quản trị Quản lý mã khuyến mãi và duyệt đánh giá,Kiểm soát khuyến mãi và nội dung,Medium,3,Backlog,To Do,FR;Admin;Promotion,TC-16
+FR-17,Story,EPIC-05,Quản trị hệ thống & Báo cáo thống kê,[FR-17] Quản trị Thống kê doanh thu và xuất báo cáo,Hỗ trợ ra quyết định kinh doanh,High,5,Backlog,To Do,FR;Admin;Report,TC-17
+NFR-04,Task,EPIC-06,Yêu cầu phi chức năng & Quản lý thay đổi,[NFR-04] Tính sẵn sàng và sao lưu dữ liệu tự động,Giảm thiểu rủi ro mất dữ liệu,Medium,2,Backlog,To Do,NFR;Reliability,TC-21
+CR-01,Task,EPIC-06,Yêu cầu phi chức năng & Quản lý thay đổi,[CR-01] Change Request Đặt Tour đoàn và hóa đơn VAT,Mở rộng phục vụ khách doanh nghiệp,Medium,5,Backlog,To Do,ChangeRequest;B2B,TC-22

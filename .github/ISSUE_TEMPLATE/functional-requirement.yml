@@ -1,0 +1,58 @@
+name: Yêu cầu chức năng (FR)
+description: Tạo Issue mới cho một Functional Requirement / User Story
+title: "[FR-XX] Tên yêu cầu chức năng"
+labels: ["type:FR", "status:todo"]
+body:
+  - type: input
+    id: req_id
+    attributes:
+      label: Mã yêu cầu (Req ID)
+      placeholder: "Ví dụ: FR-18"
+    validations:
+      required: true
+  - type: dropdown
+    id: epic
+    attributes:
+      label: Thuộc Epic
+      options:
+        - "EPIC-01: Quản lý tài khoản & Phân quyền người dùng"
+        - "EPIC-02: Khám phá, Tìm kiếm & Xem thông tin Tour du lịch"
+        - "EPIC-03: Đặt Tour, Khuyến mãi & Thanh toán trực tuyến"
+        - "EPIC-04: Chăm sóc khách hàng & Tương tác"
+        - "EPIC-05: Quản trị hệ thống & Báo cáo thống kê"
+        - "EPIC-06: Yêu cầu phi chức năng & Quản lý thay đổi (NFR & CR)"
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Độ ưu tiên
+      options:
+        - "Highest"
+        - "High"
+        - "Medium"
+        - "Low"
+    validations:
+      required: true
+  - type: textarea
+    id: user_story
+    attributes:
+      label: User Story
+      description: Mô tả theo mẫu "Là một <vai trò>, tôi muốn <chức năng> để <lợi ích>."
+      placeholder: "Là một khách hàng, tôi muốn..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Tiêu chí nghiệm thu (Acceptance Criteria)
+      value: |
+        - [ ] Tiêu chí 1
+        - [ ] Tiêu chí 2
+    validations:
+      required: true
+  - type: input
+    id: traceability
+    attributes:
+      label: Truy xuất Test Case / Yêu cầu liên quan
+      placeholder: "Ví dụ: TC-18, phụ thuộc #2"

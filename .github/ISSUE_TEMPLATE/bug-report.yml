@@ -1,0 +1,31 @@
+name: Báo lỗi (Bug Report)
+description: Ghi nhận lỗi phát sinh đối chiếu với đặc tả yêu cầu
+title: "[BUG] Mô tả ngắn lỗi"
+labels: ["type:Bug", "status:todo"]
+body:
+  - type: input
+    id: related_req
+    attributes:
+      label: Liên quan đến mã yêu cầu / Issue
+      placeholder: "Ví dụ: FR-09 (#15)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+      value: |
+        1. Mở trang...
+        2. Thực hiện...
+        3. Quan sát lỗi...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Kết quả mong đợi vs thực tế
+      value: |
+        - **Mong đợi**:
+        - **Thực tế**:
+    validations:
+      required: true
